@@ -1,0 +1,31 @@
+# Môi trường ảo (Rất nặng, không cần thiết vì Docker tự cài trong container)
+.venv/
+venv/
+env/
+bin/
+lib/
+share/
+
+# File chứa Token/Mật khẩu (Quan trọng nhất - phải loại bỏ để bảo mật)
+.env
+
+# Cache của Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Git (Lịch sử commit, không cần thiết để chạy ứng dụng)
+.git/
+.gitignore
+
+# Logs (File nhật ký phát sinh trong quá trình chạy thử)
+*.log
+
+# Docker (Chính nó và file compose cũng không cần vào trong app)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# File tạm của hệ thống
+.DS_Store
+Thumbs.db
